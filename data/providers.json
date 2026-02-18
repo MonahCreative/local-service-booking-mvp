@@ -1,0 +1,29 @@
+[
+  {
+    "id": "prov_1001",
+    "name": "Juma Fundi Umeme",
+    "phone": "0712 000 111",
+    "location": "Dar es Salaam - Sinza",
+    "serviceId": "svc_1",
+    "description": "Wiring, socket repairs, meter box setup.",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "id": "prov_1002",
+    "name": "Asha Fundi Bomba",
+    "phone": "0755 222 333",
+    "location": "Dar es Salaam - Mbezi",
+    "serviceId": "svc_2",
+    "description": "Leaking pipes, sink installation, water heaters.",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "id": "prov_1003",
+    "name": "Kassim Clean Team",
+    "phone": "0788 444 555",
+    "location": "Dodoma - Nzuguni",
+    "serviceId": "svc_3",
+    "description": "Deep cleaning + office cleaning contracts.",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  }
+]

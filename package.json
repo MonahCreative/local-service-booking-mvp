@@ -1,0 +1,16 @@
+{
+  "name": "local-service-booking-mvp",
+  "version": "1.0.0",
+  "description": "MVP: Local Service Booking (Tanzania) - Node.js + Express + JSON storage",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

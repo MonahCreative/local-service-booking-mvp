@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin - Add Provider</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header>
+  <a href="/">Home</a>
+  <a href="/admin-requests.html">Admin: Requests</a>
+</header>
+
+<main>
+  <h1>Admin: Add Provider</h1>
+  <div id="notice"></div>
+  <br />
+
+  <form id="providerForm" class="card">
+    <div class="row">
+      <div>
+        <label class="small">Name *</label>
+        <input id="name" class="input" required />
+      </div>
+      <div>
+        <label class="small">Phone *</label>
+        <input id="phone" class="input" required />
+      </div>
+    </div>
+
+    <div class="row" style="margin-top:12px;">
+      <div>
+        <label class="small">Location *</label>
+        <input id="location" class="input" required />
+      </div>
+      <div>
+        <label class="small">Service *</label>
+        <select id="serviceId" class="input"></select>
+      </div>
+    </div>
+
+    <div style="margin-top:12px;">
+      <label class="small">Description</label>
+      <textarea id="description" class="input" rows="3"></textarea>
+    </div>
+
+    <div style="margin-top:12px;">
+      <button class="btn" type="submit">Add Provider</button>
+    </div>
+  </form>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Request Service</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header>
+  <a href="/">Home</a>
+  <a href="/providers.html">Providers</a>
+</header>
+
+<main>
+  <h1>Request Service</h1>
+  <div id="notice"></div>
+  <br />
+
+  <form id="requestForm" class="card">
+    <label class="small">Provider ID</label>
+    <input id="providerId" class="input" placeholder="providerId" />
+
+    <div class="row" style="margin-top:12px;">
+      <div>
+        <label class="small">Your Name *</label>
+        <input id="customerName" class="input" required />
+      </div>
+      <div>
+        <label class="small">Phone *</label>
+        <input id="customerPhone" class="input" required placeholder="07xx xxx xxx" />
+      </div>
+    </div>
+
+    <div style="margin-top:12px;">
+      <label class="small">Location</label>
+      <input id="customerLocation" class="input" placeholder="e.g. Dar - Sinza" />
+    </div>
+
+    <div style="margin-top:12px;">
+      <label class="small">Message / Problem</label>
+      <textarea id="message" rows="4" class="input" placeholder="Explain your problem..."></textarea>
+    </div>
+
+    <div style="margin-top:12px;">
+      <button class="btn" type="submit">Submit Request</button>
+    </div>
+  </form>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
